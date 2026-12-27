@@ -1,0 +1,14 @@
+{
+  "name": "edgemcp-inspector-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & web inspector for Streamable HTTP Remote MCP servers (initialize, tools/list, schemas, CORS, HSTS, latency).",
+  "type": "module",
+  "bin": {
+    "edgemcp-inspect": "./bin/edgemcp-inspect.mjs"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "homepage": "https://edgemcp-kit.tzyong990808.workers.dev"
+}
